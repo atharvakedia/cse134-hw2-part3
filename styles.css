@@ -1,0 +1,5 @@
+/* Structural borders only -- same constraint as Part 2: no other visual
+   styling beyond border/border-width to indicate base page structure. */
+header, main, article, section, footer, table, form, fieldset, details, aside, blockquote, figure {
+  border: 1px solid #999999;
+}
