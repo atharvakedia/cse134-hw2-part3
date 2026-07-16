@@ -22,11 +22,3 @@ Per the assignment's own instruction not to include irrelevant PDF text:
 - The `127.0.0.1:8080/page1.html` URL and page numbers
 - The "NOTE: the svg does not have to match..." aside in the Figure 2
   caption — that's an instruction to the student, not article content
-
-## Before you submit
-- **This must be a separate Netlify deployment** from both HW1 and HW2
-  Part 2, per the rubric.
-- Run the real W3C validator once it's live — I checked tag balance,
-  duplicate IDs, `label`/`input` pairing, and full tag coverage locally,
-  but couldn't reach validator.w3.org from this sandbox.
-- `assets/starbucks.jpg` is the actual image from the starter repo.
